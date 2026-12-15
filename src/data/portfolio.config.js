@@ -106,7 +106,7 @@ window.PORTFOLIO_CONFIG = {
         id: "sistema-gestion-administrativa",
         title: "Administrative management system",
         description:
-          "Web application developed with Python and FastAPI to support administrative operations, including income and expense tracking, petty cash management, invoicing, and accounts receivable. Developed with AI assistance, with my participation in defining requirements, configuring features, and testing the system.",
+          "AI-assisted development of a web-based administrative management system using Python and FastAPI. Participated in defining requirements, guiding feature implementation, configuring the application, testing functionality, and identifying improvements through iterative feedback.",
         technologies: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy"],
         // Reemplaza por la ruta a tu captura real (ej. "./assets/images/mi-captura.png")
         screenshot: "./assets/images/project-admin-system.svg",
@@ -231,7 +231,7 @@ window.PORTFOLIO_CONFIG = {
     eyebrow: "05 / Lets Connect",
     sectionTitle: "Contact",
     sectionSubtitle:
-      "Do you have an opportunity, project, or technical inquiry? You can write to me directly.",
+      "Do you have an opportunity, project, or technical question? You can write to me directly.",
     description:
       "Currently open to professional internship opportunities, collaborative projects, and junior positions in backend or cloud development.",
     // TODO: Reemplazar con tus datos de contacto reales
