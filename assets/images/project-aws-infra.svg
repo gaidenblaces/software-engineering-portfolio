@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F4F4F5"/>
+  <!-- Outer VPC Box -->
+  <rect x="48" y="40" width="704" height="420" rx="12" fill="#FFFFFF" stroke="#18181B" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="68" y="56" width="126" height="26" rx="4" fill="#18181B"/>
+  <text x="82" y="73" fill="#FFFFFF" font-family="monospace" font-size="12" font-weight="bold">VPC 10.0.0.0/16</text>
+
+  <!-- Public Subnet -->
+  <rect x="76" y="106" width="292" height="296" rx="8" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.5"/>
+  <text x="94" y="130" fill="#52525B" font-family="monospace" font-size="12" font-weight="bold">SUBNET PÚBLICA</text>
+  <rect x="108" y="158" width="228" height="72" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5"/>
+  <text x="128" y="190" fill="#18181B" font-family="monospace" font-size="13" font-weight="bold">EC2 Instance</text>
+  <text x="128" y="210" fill="#71717A" font-family="monospace" font-size="11">API / Reverse Proxy</text>
+
+  <rect x="108" y="256" width="228" height="72" rx="6" fill="#FFFFFF" stroke="#52525B" stroke-width="1.5"/>
+  <text x="128" y="288" fill="#18181B" font-family="monospace" font-size="13" font-weight="bold">IAM Roles &amp; Policies</text>
+  <text x="128" y="308" fill="#71717A" font-family="monospace" font-size="11">Mínimo privilegio</text>
+
+  <!-- Connection lines -->
+  <line x1="336" y1="194" x2="464" y2="194" stroke="#18181B" stroke-width="1.5"/>
+  <line x1="336" y1="292" x2="464" y2="292" stroke="#52525B" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Private / Storage Services -->
+  <rect x="432" y="106" width="292" height="296" rx="8" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.5"/>
+  <text x="450" y="130" fill="#52525B" font-family="monospace" font-size="12" font-weight="bold">ALMACENAMIENTO Y RED</text>
+
+  <rect x="464" y="158" width="228" height="72" rx="6" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5"/>
+  <text x="484" y="190" fill="#18181B" font-family="monospace" font-size="13" font-weight="bold">Amazon S3 Bucket</text>
+  <text x="484" y="210" fill="#71717A" font-family="monospace" font-size="11">Backups y activos privados</text>
+
+  <rect x="464" y="256" width="228" height="72" rx="6" fill="#FFFFFF" stroke="#52525B" stroke-width="1.5"/>
+  <text x="484" y="288" fill="#18181B" font-family="monospace" font-size="13" font-weight="bold">Security Groups</text>
+  <text x="484" y="308" fill="#71717A" font-family="monospace" font-size="11">Reglas de entrada/salida</text>
+
+  <text x="76" y="436" fill="#71717A" font-family="monospace" font-size="12">ESPACIO PARA CAPTURA — Arquitectura AWS (EC2 · VPC · S3 · IAM)</text>
+</svg>

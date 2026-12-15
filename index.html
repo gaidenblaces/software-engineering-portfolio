@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portafolio profesional de estudiante de Ingeniería de Software."
+    />
+    <title>Portafolio | Software Engineering Student</title>
+
+    <!-- Tipografía moderna y legible con respaldo automático a fuentes del sistema -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Hojas de estilo organizadas por capas -->
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+    <link rel="stylesheet" href="./src/styles/base.css" />
+    <link rel="stylesheet" href="./src/styles/main.css" />
+
+    <!-- Archivo central de datos + componentes reutilizables + orquestador -->
+    <script defer src="./src/data/portfolio.config.js"></script>
+    <script defer src="./src/components/uiHelpers.js"></script>
+    <script defer src="./src/components/Icons.js"></script>
+    <script defer src="./src/components/ProjectCard.js"></script>
+    <script defer src="./src/components/TechGroup.js"></script>
+    <script defer src="./src/components/EducationItem.js"></script>
+    <script defer src="./src/components/ContactCard.js"></script>
+    <script defer src="./src/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
+
+    <!-- Cabecera fija minimalista -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a id="brand-logo" class="brand-link" href="#inicio">mateo.dev</a>
+
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Abrir menú de navegación"
+        ></button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Navegación principal">
+          <ul id="nav-list" class="nav-list"></ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido-principal">
+      <!-- 1. Inicio -->
+      <section id="inicio" class="hero">
+        <div class="container">
+          <div class="hero-content reveal">
+            <span id="hero-eyebrow" class="hero-eyebrow"></span>
+            <h1 id="hero-name" class="hero-name"></h1>
+            <p id="hero-role" class="hero-role"></p>
+            <p id="hero-summary" class="hero-summary"></p>
+            <div id="hero-actions" class="hero-actions"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Sobre mí -->
+      <section id="sobre-mi" class="section section--alt">
+        <div class="container">
+          <header class="section-header reveal">
+            <span id="about-eyebrow" class="section-eyebrow"></span>
+            <h2 id="about-title" class="section-title"></h2>
+            <p id="about-subtitle" class="section-subtitle"></p>
+          </header>
+
+          <div class="about-grid">
+            <div id="about-paragraphs" class="about-text reveal"></div>
+            <div id="about-focus" class="focus-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Proyectos -->
+      <section id="proyectos" class="section">
+        <div class="container">
+          <header class="section-header reveal">
+            <span id="projects-eyebrow" class="section-eyebrow"></span>
+            <h2 id="projects-title" class="section-title"></h2>
+            <p id="projects-subtitle" class="section-subtitle"></p>
+          </header>
+
+          <div id="projects-grid" class="projects-grid"></div>
+        </div>
+      </section>
+
+      <!-- 4. Tecnologías -->
+      <section id="tecnologias" class="section section--alt">
+        <div class="container">
+          <header class="section-header reveal">
+            <span id="tech-eyebrow" class="section-eyebrow"></span>
+            <h2 id="tech-title" class="section-title"></h2>
+            <p id="tech-subtitle" class="section-subtitle"></p>
+          </header>
+
+          <div id="tech-grid" class="tech-grid"></div>
+        </div>
+      </section>
+
+      <!-- 5. Educación -->
+      <section id="educacion" class="section">
+        <div class="container">
+          <header class="section-header reveal">
+            <span id="education-eyebrow" class="section-eyebrow"></span>
+            <h2 id="education-title" class="section-title"></h2>
+            <p id="education-subtitle" class="section-subtitle"></p>
+          </header>
+
+          <div class="education-layout">
+            <div>
+              <h3 id="university-title" class="education-column-title"></h3>
+              <div id="university-list" class="education-list"></div>
+            </div>
+            <div>
+              <h3 id="courses-title" class="education-column-title"></h3>
+              <div id="courses-list" class="education-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Contacto -->
+      <section id="contacto" class="section section--alt">
+        <div class="container">
+          <header class="section-header reveal">
+            <span id="contact-eyebrow" class="section-eyebrow"></span>
+            <h2 id="contact-title" class="section-title"></h2>
+            <p id="contact-subtitle" class="section-subtitle"></p>
+          </header>
+
+          <p id="contact-intro" class="contact-intro reveal"></p>
+          <div id="contact-grid" class="contact-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p id="footer-copy"></p>
+        <a class="footer-top-link" href="#inicio">Volver arriba ↑</a>
+      </div>
+    </footer>
+
+    <noscript>
+      <div class="container" style="padding: 2rem 0;">
+        <p>
+          Este portafolio requiere JavaScript habilitado para cargar el
+          contenido dinámico desde <code>src/data/portfolio.config.js</code>.
+        </p>
+      </div>
+    </noscript>
+  </body>
+</html>
